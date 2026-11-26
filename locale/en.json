@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Task reminder",
+    "description": "Arm a conversation with the bell beside its title, and DSH mails you when that task ends, is interrupted, or starts waiting for your answer or approval. Configure the SMTP account on Settings → Task reminder and send a test mail from there."
+  }
+}

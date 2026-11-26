@@ -1,0 +1,55 @@
+{
+  "name": "dsh-task-alerts",
+  "version": "0.1.0",
+  "description": "DSH 任务提醒助手：勾选要盯着的对话，任务结束、被中断或开始等你选择时，往你配置的邮箱发一封提醒邮件。",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "scripts": {
+    "check": "node test/all.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MDDC0412/dsh-task-alerts.git"
+  },
+  "homepage": "https://github.com/MDDC0412/dsh-task-alerts#readme",
+  "bugs": {
+    "url": "https://github.com/MDDC0412/dsh-task-alerts/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "notification",
+    "email",
+    "smtp"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-connection"
+      ]
+    }
+  }
+}

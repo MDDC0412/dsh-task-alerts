@@ -1,0 +1,14 @@
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+.pnpm-store/
+
+# Rendered mail previews and scratch scripts produced while iterating.
+preview*.html
+preview*.txt
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

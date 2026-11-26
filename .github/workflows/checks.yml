@@ -1,0 +1,25 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # The plugin has no runtime dependencies, so nothing to install.
+      - name: Syntax
+        run: |
+          for file in src/*.js; do node --check "$file"; done
+
+      - name: Checks
+        run: node test/all.mjs

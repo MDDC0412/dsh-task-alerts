@@ -1,0 +1,4 @@
+# dsh-task-alerts bundle patch: registers the plugin row.
+- insert:
+    - id: dsh-task-alerts
+      name: 'dsh-task-alerts'
